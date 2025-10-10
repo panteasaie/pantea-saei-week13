@@ -1,8 +1,11 @@
 import React from 'react'
-
+import Tabs from './Tabs.jsx'
+import TabsData from './TabsData'
 function App() {
   return (
-    <div>App</div>
+    <div>
+      <Tabs tabs={TabsData}/>
+    </div>
   )
 }
 
