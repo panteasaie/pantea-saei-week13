@@ -1,8 +1,8 @@
 const TabsData = [
-  { id: "about", title: "Content1", content: "lkhkjghjfgedtrtyuyouip" },
-  { id: "posts", title: "Content2", content: "lkhkjghjfgedtrtyuyouip" },
-  { id: "contact", title: "Content3", content: "lkhkjghjfgedtrtyuyouip" },
-  { id: "search", title: "Content1", content: "lkhkjghjfgedtrtyuyouip" },
+  { id: 0, title: "TAB1", content: "Content1" , paragraph:"this is a home page" },
+  { id: 1, title: "TAB2", content: "Content2" , paragraph:"this is a second page" },
+  { id: 2, title: "TAB3", content: "Content3" , paragraph:"this is a third page" },
+  { id: 3, title: "TAB4", content: "Content4" , paragraph:"this is a fourth page"},
 ];
 
 export default TabsData;
