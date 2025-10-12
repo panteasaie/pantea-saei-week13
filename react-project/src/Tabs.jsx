@@ -1,5 +1,6 @@
 import React from "react";
 import { useState } from "react";
+import './index.css'
 function Tabs({ tabs }) {
   const [activeTab, setActiveTab] = useState(0);
 
@@ -19,7 +20,7 @@ function Tabs({ tabs }) {
         ))}
       </div>
       <div className="tab-content">{tabs[activeTab].content}</div>
-         <div className="tab-content">{tabs[activeTab].paragraph}</div>
+         <div className="tab-paragraph">{tabs[activeTab].paragraph}</div>
     </div>
   );
 }
