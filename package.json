@@ -1,5 +1,5 @@
 {
-  "name": "react-project",
+  "name": "react-tabs-component",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -23,5 +23,6 @@
     "eslint-plugin-react-refresh": "^0.4.22",
     "globals": "^16.4.0",
     "vite": "^7.1.7"
-  }
+  },
+  "description": "Reusable React tabs component that remembers the active tab in localStorage"
 }
